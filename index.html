@@ -32,6 +32,11 @@ footer{background:#061720;color:#fff;padding:42px 0 25px}.foot{display:flex;alig
 .reveal{opacity:0;transform:translateY(22px);transition:.65s}.reveal.visible{opacity:1;transform:none}
 @media(max-width:800px){.navlinks{display:none}.heroGrid{grid-template-columns:1fr;padding:65px 0 30px}.heroArt{height:320px}.orb{width:290px}.products{grid-template-columns:repeat(2,1fr)}.visual{height:185px}.foot{flex-direction:column}.comingCard{padding:27px;align-items:flex-start;flex-direction:column}}
 @media(max-width:520px){.wrap{width:calc(100% - 28px)}.nav{height:66px;gap:12px}.logo{width:42px;height:42px}.brand b{font-size:18px}.brand span{font-size:8px;letter-spacing:1.5px}.cartbtn{padding:9px 11px;font-size:11px}.heroGrid{padding-top:50px;gap:10px}.hero h1{font-size:48px}.hero p{font-size:14px}.heroArt{height:280px}.orb{width:250px}.cup{transform:scale(.85)}.fruit{font-size:40px}.section{padding:58px 0}.products{gap:10px}.visual{height:150px}.drinkCup{transform:scale(.82)}.fruitIcon{font-size:30px}.fruitB{font-size:24px}.details{padding:13px}.details h3{font-size:16px}.details p{font-size:10px;min-height:45px}.priceRow{align-items:flex-start;gap:7px;flex-direction:column}.add{width:100%}.comingCard h2{font-size:29px}}
+/* Ajuste das fotos reais: garrafa inteira visível, sem cortar a tampa ou a base */
+.product .visual{height:270px}
+.product .visual .productPhoto{box-sizing:border-box;width:auto;max-width:88%;height:94%;max-height:94%;padding:0;object-fit:contain;object-position:center center}
+@media(max-width:800px){.product .visual{height:220px}}
+@media(max-width:520px){.product .visual{height:205px}.product .visual .productPhoto{max-width:86%;height:94%}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
 </head>
